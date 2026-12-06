@@ -80,5 +80,5 @@ Generative AI tools were used as a support resource during development for code 
 - Course: IT1208 – Web Technologies
 - Assessment: Continuous Assessment 2 – Take-Home Assignment 2026
 - Project: Azure Coast Villa – Room Booking System
-- Student Name: P.G.A.Kaushalya
-- Registration Number: 24IT0481
+- Student Name: R.L.H.C.Silva
+- Registration Number: 24IT0531
